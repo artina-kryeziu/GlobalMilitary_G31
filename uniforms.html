@@ -22,6 +22,35 @@
         </div>
     </header>
 
+    <main class="kutia">
+        <section class="hyrja">
+            <h1>Evolucioni i Uniformave Ushtarake</h1>
+            <p>Eksploroni teknologjinë e kamuflazhit, materialet mbrojtëse dhe standardet e ushtrive më moderne në botë.</p>
+            <img src="images/military.webp" alt="Ushtar i njësive speciale me uniformë moderne taktike dhe pajisje mbrojtëse">
+        </section>
+
+        <section class="kontrollet">
+            <div>
+                <label for="kerkimi">Kërko sipas shtetit ose modelit:</label>
+                <input type="text" id="kerkimi" name="kerkimi" placeholder="p.sh. Kosovë, MultiCam...">
+            </div>
+            <div>
+                <button type="button" class="filter aktive" data-terreni="all">Të gjitha</button>
+                <button type="button" class="filter" data-terreni="Pyll">Pyll / Malor</button>
+                <button type="button" class="filter" data-terreni="Shkretëtirë">Shkretëtirë</button>
+                <button type="button" class="filter" data-terreni="Multicam">Multicam</button>
+                <button type="button" class="filter" data-terreni="Dimër">Dimër / Arktik</button>
+                <button type="button" class="filter" data-terreni="Urban">Urban / Taktik</button>
+            </div>
+        </section>
+
+        <p id="statistikat"></p>
+
+        <section id="rrjeti"></section>
+        
+    </main>
+
+
 
 </body>
 </html>
