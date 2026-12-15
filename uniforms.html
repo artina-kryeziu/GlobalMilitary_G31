@@ -156,7 +156,38 @@
             <h3>A e dini se?</h3>
             <p>Shumica e uniformave të NATO-s përdorin përzierjen <strong>NYCO Ripstop</strong> (50% Najlon, 50% Pambuk) për rezistencë të lartë <em>pa penguar ajrosjen</em>.</p>
         </aside>
-
+        
+        <section>
+            <h2>Sugjero një Uniformë për Arkivën</h2>
+            <p><small>Të gjitha fushat e mëposhtme janë të detyrueshme për verifikim.</small></p>
+            <form id="forma">
+                <div>
+                    <label for="shteti">Shteti:</label>
+                    <input type="text" id="shteti" name="shteti" minlength="3" maxlength="50" required>
+                </div>
+                <div>
+                    <label for="modeli">Emri ose Modeli i Uniformës:</label>
+                    <input type="text" id="modeli" name="modeli" minlength="2" maxlength="50" required>
+                </div>
+                <div>
+                    <label for="terreni">Lloji i Terrenit:</label>
+                    <select id="terreni" name="terreni" required>
+                        <option value="">Zgjidhni terrenin</option>
+                        <option value="pyll">Pyll / Malor</option>
+                        <option value="shkretetire">Shkretëtirë</option>
+                        <option value="multicam">Multicam</option>
+                        <option value="dimer">Dimër / Arktik</option>
+                        <option value="urban">Urban / Taktik</option>
+                    </select>
+                </div>
+                <div>
+                    <label for="pershkrimi">Përshkrim i shkurtër:</label>
+                    <textarea id="pershkrimi" name="pershkrimi" rows="4" minlength="10" required></textarea>
+                </div>
+                <button type="submit">Dërgo Sugjerimin</button>
+                <p id="mesazhi"></p>
+            </form>
+        </section>
     </main>
 
 
