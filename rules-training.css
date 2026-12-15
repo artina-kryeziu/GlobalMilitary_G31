@@ -128,7 +128,6 @@ main { flex: 1; }
 
 .buton-filtri:hover, .buton-filtri.aktiv { background-color: #6b762e; }
 
-/* Fazat & Kartat (3 kolona në desktop si te uniforms.css) */
 .faza { margin-bottom: 3rem; }
 .faza:last-child { margin-bottom: 0; }
 .faza.fshehur { display: none; }
@@ -168,3 +167,58 @@ main { flex: 1; }
 
 .karta-trajnimit h4 { color: #c2b280; font-size: 18px; margin-bottom: 0.5rem; }
 
+.mbeshtjellesi-tabeles { width: 100%; overflow-x: auto; margin-top: 1rem; }
+
+.tabela-rregullave {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #262b26;
+}
+
+.tabela-rregullave th, .tabela-rregullave td {
+    padding: 0.9rem;
+    text-align: left;
+    border-bottom: 1px solid #3a423a;
+}
+
+.tabela-rregullave th { background-color: #4b5320; }
+.tabela-rregullave td:first-child { color: #c2b280; font-weight: 700; }
+.tabela-rregullave tbody tr:nth-child(even) { background-color: rgba(255, 255, 255, 0.03); }
+.tabela-rregullave td.pasoja-e-rende { color: #E88C78; font-weight: 700; }
+
+.shenim-tabeles { margin-top: 1.5rem; text-align: center; color: #b0b5b0; font-size: 14px; }
+.shenim-tabeles a { color: #c2b280; }
+.shenim-tabeles a:hover { color: #f0f0f0; }
+
+a:focus-visible, button:focus-visible {
+    outline: 2px solid #c2b280;
+    outline-offset: 2px;
+}
+
+.fundi-i-faqes {
+    text-align: center;
+    padding: 1.5rem;
+    background-color: #1a1d1a;
+    border-top: 3px solid #4b5320;
+    color: #b0b5b0;
+}
+
+.logoja-fundit { color: #f0f0f0; text-decoration: none; font-weight: 700; font-size: 20px; }
+
+@media (max-width: 800px) {
+    .rrjeta-trajnimeve { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .permbajtja-e-kokes { flex-direction: column; text-align: center; }
+    .lista-e-menyse { justify-content: center; flex-wrap: wrap; }
+    .koka-e-fazes { flex-wrap: wrap; }
+    .koka-e-fazes p { margin-left: 0; width: 100%; }
+}
+
+@media (max-width: 520px) {
+    .rrjeta-trajnimeve { grid-template-columns: 1fr; }
+    .pjesa-trajnime h1 { font-size: 26px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .pjesa-trajnime { animation: none; }
+    .karta-trajnimit, .buton-filtri, .lista-e-menyse a { transition: none; }
+}
