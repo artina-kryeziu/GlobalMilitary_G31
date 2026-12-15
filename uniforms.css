@@ -17,3 +17,35 @@ body {
 main {flex: 1; }
 section { margin-bottom: 48px; }
 .kutia { width: 90%; max-width: 1200px; margin: 0 auto; }
+
+header { 
+    background-color: #1a1d1a; 
+    border-bottom: 3px solid #4b5320; 
+    padding: 1rem 0; 
+}
+header .kutia { 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    flex-wrap: wrap; gap: 1rem; 
+}
+
+.logoja {
+    color: #f0f0f0;
+    font-size: 28px;
+    font-weight: 700;
+    text-decoration: none;
+    letter-spacing: 2px;
+}
+
+.logoja span { color: #c2b280; }
+
+nav ul { list-style: none; display: flex; gap: 1.5rem; }
+nav a { 
+    color: #f0f0f0; 
+    text-decoration: none; 
+    font-weight: 700; 
+    padding: 0.5rem; 
+    transition: color 0.3s ease; 
+}
+nav a:hover, nav a.aktive { color: #c2b280; }
