@@ -173,3 +173,35 @@ a:focus-visible, button:focus-visible, input:focus, textarea:focus, select:focus
     outline: 2px solid #c2b280;
     outline-offset: 2px;
 }
+
+#modal {
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background-color: rgba(0, 0, 0, 0.8);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+#modal div {
+    background-color: #262b26;
+    padding: 2rem;
+    border-radius: 8px;
+    max-width: 480px;
+    width: 90%;
+    border: 2px solid #c2b280;
+    position: relative;
+}
+
+#mbyll {
+    position: absolute;
+    top: 10px; right: 15px;
+    background-color: transparent;
+    border: none;
+    color: #f0f0f0;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+footer { text-align: center; padding: 1.5rem; background-color: #1a1d1a; color: #b0b5b0; }
