@@ -205,3 +205,20 @@ a:focus-visible, button:focus-visible, input:focus, textarea:focus, select:focus
 }
 
 footer { text-align: center; padding: 1.5rem; background-color: #1a1d1a; color: #b0b5b0; }
+
+@media (max-width: 800px) {
+    #rrjeti { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    header .kutia, .kontrollet { flex-direction: column; align-items: stretch; text-align: center; }
+    nav ul { justify-content: center; flex-wrap: wrap; }
+    .kontrollet input { width: 100%; margin-top: 0.4rem; }
+}
+
+@media (max-width: 520px) {
+    #rrjeti { grid-template-columns: 1fr; }
+    .hyrja h1 { font-size: 24px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .hyrja { animation: none; }
+    article, .filter, .detajet, nav a, form button { transition: none; }
+}
