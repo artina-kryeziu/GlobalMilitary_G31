@@ -132,3 +132,65 @@ const uniformat = [
         detajet: "Uniformë taktike me ngjyra të errëta dhe mbrojtje të integruar në gjunjë dhe bërryla për operacione urbane dhe ndërhyrje të shpejta."
     }
 ];
+
+const rrjeti = document.getElementById("rrjeti");
+const statistikat = document.getElementById("statistikat");
+
+function shfaqUniformat(lista) {
+    rrjeti.innerHTML = "";
+
+    if (lista.length === 0) {
+        const mesazhiBosh = document.createElement("p");
+        mesazhiBosh.textContent = "Nuk u gjet asnjë uniformë.";
+        rrjeti.append(mesazhiBosh);
+
+        statistikat.textContent = "Modele të shfaqura: 0";
+        return;
+    }
+
+    const peshaTotale = lista.reduce(function(shuma, item) {
+        return shuma + item.pesha;
+    }, 0);
+    const mesatarja = (peshaTotale / lista.length).toFixed(2);
+    statistikat.textContent = "Modele të shfaqura: " + lista.length + " | Pesha mesatare e veshjes: " + mesatarja + " kg";
+
+
+    const vitiAktual = new Date().getFullYear();
+
+    lista.map(function(u) {
+        const vitet = vitiAktual - u.viti;
+
+        const article = document.createElement("article");
+        const div = document.createElement("div");
+
+        const img = document.createElement("img");
+        img.src = u.imazhi;
+        img.alt = u.alt;
+
+        const span = document.createElement("span");
+        span.classList.add("etiketa");
+        span.textContent = u.terreni;
+
+        const h3 = document.createElement("h3");
+        h3.textContent = u.shteti;
+
+        const pModeli = document.createElement("p");
+        pModeli.innerHTML = "<strong>Modeli:</strong> " + u.modeli;
+
+        const pPesha = document.createElement("p");
+        pPesha.innerHTML = "<strong>Pesha e veshjes:</strong> " + u.pesha.toFixed(2) + " kg";
+
+        const pSherbimi = document.createElement("p");
+        pSherbimi.innerHTML = "<strong>Në shërbim:</strong> " + vitet + " vite (nga " + u.viti + ")";
+
+        const button = document.createElement("button");
+        button.type = "button";
+        button.classList.add("detajet");
+        button.setAttribute("data-id", u.id);
+        button.textContent = "Shiko Detajet";
+
+        div.append(span, h3, pModeli, pPesha, pSherbimi, button);
+        article.append(img, div);
+        rrjeti.append(article);
+    });
+}
