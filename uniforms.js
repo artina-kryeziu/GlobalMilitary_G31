@@ -54,4 +54,81 @@ const uniformat = [
         alt: "Ushtar britanik me uniformën kamuflazh MTP Multi-Terrain",
         detajet: "Kombinon format tradicionale britanike DPM me spektrin e ngjyrave MultiCam për operacione në terrene të përziera."
     },
+    {
+        id: 6,
+        shteti: "SHBA (USMC)",
+        modeli: "Desert MARPAT",
+        terreni: "Shkretëtirë",
+        viti: 2002,
+        pesha: 1.70,
+        imazhi: "images/usmc.jpg",
+        alt: "Ushtar i marinës së SHBA-së me uniformën kamuflazh Desert MARPAT në shkretëtirë",
+        detajet: "Kamuflazh dixhital i dizajnuar posaçërisht për operacione në shkretëtirë dhe zona aride me mikropikselë që imitojnë rërën."
+    },
+    {
+        id: 7,
+        shteti: "Spanjë",
+        modeli: "Pixelado Árido",
+        terreni: "Shkretëtirë",
+        viti: 2009,
+        pesha: 1.65,
+        imazhi: "images/spanje.jpg",
+        alt: "Ushtar spanjoll me uniformën dixhitale të shkretëtirës Pixelado Árido",
+        detajet: "Versioni i shkretëtirës me dizajn digjital i ushtrisë spanjolle, i optimizuar për temperaturat e larta dhe terrenet shkëmbore."
+    },
+    {
+        id: 8,
+        shteti: "Suedi",
+        modeli: "M90K Winter / Snow",
+        terreni: "Dimër",
+        viti: 1990,
+        pesha: 2.35,
+        imazhi: "images/suedi.jpg",
+        alt: "Ushtar suedez me uniformën dimërore M90K Winter në terren me borë",
+        detajet: "Dizajn gjeometrik me forma të mprehta bardhë e gri, i ndërtuar për fshehje optimale dhe izolim termik në kushte bore dhe akulli."
+    },
+    {
+        id: 9,
+        shteti: "Finlandë",
+        modeli: "M05 Snow Camouflage",
+        terreni: "Dimër",
+        viti: 2007,
+        pesha: 2.25,
+        imazhi: "images/finlande.jpg",
+        alt: "Ushtar finlandez me uniformën kamuflazh dimërore M05 Snow Camouflage",
+        detajet: "Model i zhvilluar nga fotografia e pyjeve finlandeze në dimër, shumë efektiv në mjedise sub-arktike."
+    },
+    {
+        id: 10,
+        shteti: "Kanada",
+        modeli: "CADPAT TW (Temperate Woodland)",
+        terreni: "Pyll",
+        viti: 1997,
+        pesha: 1.90,
+        imazhi: "images/kanada.jpg",
+        alt: "Ushtar kanadez me uniformën kamuflazh dixhitale pyjore CADPAT TW",
+        detajet: "Kamuflazhi i parë dixhital i prodhuar në masë në botë, i cili zvogëlon dukshmërinë përmes pajisjeve të shikimit natën."
+    },
+    {
+        id: 11,
+        shteti: "Australi",
+        modeli: "AMCU (Australian MultiCam)",
+        terreni: "Shkretëtirë",
+        viti: 2014,
+        pesha: 1.75,
+        imazhi: "images/australi.jpg",
+        alt: "Ushtar australian me uniformën kamuflazh AMCU në terren shkëmbor",
+        detajet: "Përshtatje e veçantë e MultiCam-it për terrenet e thata, shkëmbore dhe shkurret e kontinentit australian."
+    },
+    {
+        id: 12,
+        shteti: "Njësi Speciale (NATO)",
+        modeli: "Tactical Night / Urban",
+        terreni: "Urban",
+        viti: 2018,
+        pesha: 1.95,
+        imazhi: "images/nato.jpg",
+        alt: "Pjesëtar i njësisë speciale me uniformë taktike të errët për operacione urbane",
+        detajet: "Uniformë taktike me ngjyra të errëta dhe mbrojtje të integruar në gjunjë dhe bërryla për operacione urbane dhe ndërhyrje të shpejta."
+    }
 ];
