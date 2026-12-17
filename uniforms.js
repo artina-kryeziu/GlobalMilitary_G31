@@ -194,3 +194,35 @@ function shfaqUniformat(lista) {
         rrjeti.append(article);
     });
 }
+
+const kerkimi = document.getElementById("kerkimi");
+const butonat = document.querySelectorAll(".filter");
+let terreniZgjedhur = "all";
+
+function filtro() {
+    const fjala = kerkimi.value.trim().toLowerCase();
+
+    const rezultati = uniformat.filter(function(u) {
+        const saktTerreni = (terreniZgjedhur === "all" || u.terreni === terreniZgjedhur);
+        const saktFjala = u.shteti.toLowerCase().includes(fjala) || u.modeli.toLowerCase().includes(fjala);
+        return saktTerreni && saktFjala;
+    });
+
+    shfaqUniformat(rezultati);
+}
+
+kerkimi.addEventListener("input", filtro);
+
+butonat.forEach(function(butoni) {
+    if (butoni.id !== "butoni-tabeles") {
+        butoni.addEventListener("click", function() {
+            butonat.forEach(function(b) {
+                if (b.id !== "butoni-tabeles") b.classList.remove("aktive");
+            });
+            butoni.classList.add("aktive");
+            terreniZgjedhur = butoni.getAttribute("data-terreni");
+            filtro();
+        });
+    }
+});
+
