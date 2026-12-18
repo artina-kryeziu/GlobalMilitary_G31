@@ -248,5 +248,36 @@ mbyll.addEventListener("click", function() {
     modal.style.display = "none";
 });
 
+const forma = document.getElementById("forma");
+const mesazhi = document.getElementById("mesazhi");
+
+forma.addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    const shteti = document.getElementById("shteti").value.trim();
+    const modeli = document.getElementById("modeli").value.trim();
+    const pershkrimi = document.getElementById("pershkrimi").value.trim();
+
+    if (shteti.length < 2 || modeli.length < 2 || pershkrimi.length < 10) {
+        mesazhi.style.color = "#ff6b6b";
+        mesazhi.textContent = "Gabim: Plotësoni të gjitha fushat saktë (përshkrimi min. 10 shkronja).";
+        return;
+    }
+
+    mesazhi.style.color = "#51cf66";
+    mesazhi.textContent = "Faleminderit! Sugjerimi u dërgua me sukses.";
+    forma.reset();
+
+    setTimeout(function() {
+        mesazhi.textContent = "";
+    }, 4000);
+});
+
+$("#butoni-tabeles").click(function() {
+    $("#tabela-kutia").slideToggle(400);
+});
+
+shfaqUniformat(uniformat);
+
 
 
