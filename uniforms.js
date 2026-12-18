@@ -226,3 +226,27 @@ butonat.forEach(function(butoni) {
     }
 });
 
+const modal = document.getElementById("modal");
+const titulliModal = document.getElementById("titulli-modal");
+const tekstiModal = document.getElementById("teksti-modal");
+const mbyll = document.getElementById("mbyll");
+
+rrjeti.addEventListener("click", function(event) {
+    if (event.target.classList.contains("detajet")) {
+        const id = Number(event.target.getAttribute("data-id"));
+        const u = uniformat.find(function(item) {
+            return item.id === id;
+        });
+
+        titulliModal.textContent = u.shteti + " - " + u.modeli;
+        tekstiModal.textContent = u.detajet;
+        modal.style.display = "flex";
+    }
+});
+
+mbyll.addEventListener("click", function() {
+    modal.style.display = "none";
+});
+
+
+
