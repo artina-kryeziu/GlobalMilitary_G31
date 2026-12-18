@@ -1,17 +1,12 @@
+/* BAZA */
 * {
-    box-sizing: border-box;
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
 }
 
-/* Mundëson lëvizjen e butë gjatë kalimit nga një seksion
-   në tjetrin kur përdoruesi klikon një lidhje. */
-html {
-    scroll-behavior: smooth;
-}
+html { scroll-behavior: smooth; }
 
-/* Përcakton pamjen e përgjithshme të faqes:
-   fontin, ngjyrën e sfondit, tekstin dhe rreshtimin vertikal. */
 body {
     font-family: Arial, sans-serif;
     background: linear-gradient(135deg, #121412, #1e241e);
@@ -22,262 +17,164 @@ body {
     flex-direction: column;
 }
 
-/* Bën që pjesa kryesore të zërë hapësirën e mbetur
-   ndërmjet menysë dhe fundit të faqes. */
-main {
-    flex: 1;
-}
+main { flex: 1; }
 
-
-
-/* Stilizon pjesën e sipërme të faqes dhe vijën ndarëse. */
+/* KOKA DHE MENUJA */
 .koka {
-    background-color: #1a1d1a;
+    background: #1a1d1a;
     border-bottom: 3px solid #4b5320;
-    padding: 1rem 0;
+    padding: 16px 0;
 }
 
-/* Vendos logon dhe menynë në një rresht.
-   Përdor flex për t'i larguar elementet nga njëri-tjetri. */
 .shiriti-navigimit {
     width: 90%;
     max-width: 1200px;
-    margin: 0 auto;
+    margin: auto;
     display: flex;
     justify-content: space-between;
     align-items: center;
     flex-wrap: wrap;
-    gap: 1rem;
+    gap: 16px;
 }
 
-/* Përcakton madhësinë, ngjyrën dhe trashësinë e logos. */
 .logoja {
     color: #f0f0f0;
     font-size: 28px;
-    font-weight: 700;
+    font-weight: bold;
     text-decoration: none;
     letter-spacing: 2px;
 }
 
-/* Ndryshon ngjyrën e pjesëve të caktuara të logos
-   dhe titullit kryesor. */
 .logoja span,
 .fundi-faqes span,
 .pjesa-kryesore h1 span {
     color: #c2b280;
 }
 
-/* Heq shenjat e listës dhe vendos lidhjet e menysë horizontalisht. */
 .lidhjet-navigimit {
-    list-style: none;
     display: flex;
-    gap: 1.5rem;
+    gap: 24px;
+    list-style: none;
 }
 
-/* Përcakton pamjen e lidhjeve të menysë. */
 .lidhjet-navigimit a {
     color: #f0f0f0;
     text-decoration: none;
-    font-weight: 700;
-    padding: 0.5rem;
-    transition: color 0.3s ease;
+    font-weight: bold;
+    transition: 0.3s;
 }
 
-/* Ndryshon ngjyrën kur përdoruesi kalon me maus
-   mbi një lidhje ose kur ajo është aktive. */
 .lidhjet-navigimit a:hover,
 .lidhjet-navigimit a.aktive {
     color: #c2b280;
 }
 
+/* PJESA KRYESORE */
 
-
-/* Krijon seksionin hyrës me fotografi në sfond,
-   madhësi të përcaktuar dhe përmbajtje të pozicionuar majtas. */
 .pjesa-kryesore {
-    width: 90%;
-    max-width: 1200px;
-    min-height: 430px;
-    margin: 2rem auto 0;
-    padding: 4rem 3rem;
-
+    width: 95%;
+    max-width: 1450px;
+    min-height: 450px;
+    margin: 48px auto 0;
+    padding: 75px 36px;
     display: flex;
-    align-items: center;
-    justify-content: flex-start;
-
+    flex-direction: column;
+    justify-content: center;
     text-align: left;
-
-    /* Shton një shtresë të errët mbi fotografi
-       që teksti të jetë më i lexueshëm. */
-    background:
-        linear-gradient(
-            90deg,
-            rgba(10, 15, 10, 0.95) 0%,
-            rgba(10, 15, 10, 0.75) 45%,
-            rgba(10, 15, 10, 0.15) 100%
-        ),
-        url("bckg.png");
-
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-
+    background: rgba(75, 83, 32, 0.2);
     border: 1px solid #4b5320;
     border-radius: 8px;
-
-    /* Aktivizon animacionin kur shfaqet seksioni. */
-    animation: shfaqje 0.8s ease;
 }
 
-/* Kufizon gjerësinë e tekstit në pjesën hyrëse. */
-.permbajtja-kryesore {
-    max-width: 550px;
-}
 
-/* Përcakton animacionin:
-   seksioni shfaqet gradualisht dhe lëviz nga lart-poshtë. */
-@keyframes shfaqje {
-    from {
-        opacity: 0;
-        transform: translateY(-20px);
-    }
-
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
-}
-
-/* Stilizon etiketën e pjesës hyrëse dhe titullit të seksionit. */
 .etiketa-kryesore,
 .titulli-seksionit span {
     color: #c2b280;
     font-size: 13px;
-    font-weight: 700;
+    font-weight: bold;
     letter-spacing: 3px;
 }
 
-/* Përcakton madhësinë dhe hapësirat e titullit kryesor. */
 .pjesa-kryesore h1 {
-    font-size: 42px;
-    margin: 0.7rem 0;
+    font-size: 38px;
+    margin: 8px 0;
 }
 
-/* Stilizon përshkrimin e pjesës hyrëse. */
 .pjesa-kryesore p {
-    max-width: 500px;
-    margin: 0 0 1.5rem 0;
+    max-width: 600px;
+    margin-bottom: 24px;
     color: #e0e0e0;
 }
 
-/* Krijon butonin që e dërgon përdoruesin te pajisjet. */
-.butoni-kryesor {
+/* BUTONAT */
+.butoni-kryesor,
+.butoni-filtrues {
     display: inline-block;
-    padding: 0.7rem 1.4rem;
-    background-color: #4b5320;
+    padding: 10px 19px;
+    background: #1a1d1a;
     color: #f0f0f0;
-    border: 1px solid #c2b280;
+    border: 1px solid #4b5320;
     border-radius: 4px;
     text-decoration: none;
-    font-weight: 700;
+    font-weight: bold;
     cursor: pointer;
-    transition: background-color 0.3s ease;
+    transition: 0.3s;
 }
 
-/* Ndryshon ngjyrën e butonit kur kalon mausi mbi të. */
-.butoni-kryesor:hover {
-    background-color: #6b762e;
+.butoni-kryesor { background: #4b5320; }
+
+.butoni-kryesor:hover,
+.butoni-filtrues:hover,
+.butoni-filtrues.aktiv {
+    background: #6b762e;
 }
 
-
-
-
-/* Përcakton gjerësinë dhe hapësirat e seksionit të pajisjeve. */
+/* PAJISJET DHE FILTRAT */
 .seksioni-pajisjeve {
     width: 90%;
     max-width: 1200px;
-    margin: 0 auto;
-    padding: 3rem 0;
+    margin: auto;
+    padding: 48px 0;
 }
 
-/* Vendos titullin dhe përshkrimin në qendër. */
 .titulli-seksionit {
     text-align: center;
-    margin-bottom: 2rem;
+    margin-bottom: 32px;
 }
 
-/* Përcakton madhësinë e titullit të seksionit. */
-.titulli-seksionit h2 {
-    font-size: 28px;
-    margin: 0.3rem 0;
-}
+.titulli-seksionit h2 { font-size: 28px; }
 
-
-/* ============================= */
-/* BUTONAT FILTRUES */
-/* ============================= */
-
-/* Rreshton butonat në qendër dhe krijon hapësirë ndërmjet tyre. */
 .butonat-filtrues {
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
-    gap: 0.5rem;
-    margin-bottom: 2.5rem;
+    gap: 8px;
+    margin-bottom: 40px;
 }
 
-/* Përcakton pamjen fillestare të butonave filtrues. */
-.butoni-filtrues {
-    display: inline-block;
-    padding: 0.6rem 1.2rem;
-    background-color: #1a1d1a;
-    color: #f0f0f0;
-    border: 1px solid #4b5320;
-    border-radius: 4px;
-    font-weight: 700;
-    cursor: pointer;
-    transition: background-color 0.3s ease;
-}
-
-/* Ndryshon ngjyrën e butonit kur kalohet me maus
-   ose kur është zgjedhur një kategori. */
-.butoni-filtrues:hover,
-.butoni-filtrues.aktiv {
-    background-color: #6b762e;
-}
-
-/* Organizohen kartat në tri kolona të barabarta.
-   Hapësira ndërmjet kartave caktohet me gap. */
+/* KARTELAT */
 .rrjeti-pajisjeve {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 1.5rem;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
 }
 
-/* Përcakton pamjen e secilës kartë të pajisjes. */
 .karta-pajisjes {
-    background-color: #262b26;
-    border: 1px solid #3a423a;
-    border-radius: 8px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
-    overflow: hidden;
-
     display: flex;
     flex-direction: column;
-
-    /* Shton efekt lëvizjeje dhe hijeje gjatë kalimit me maus. */
-    transition: transform 0.3s ease,
-                box-shadow 0.3s ease;
+    background: #262b26;
+    border: 1px solid #3a423a;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    transition: 0.3s;
 }
 
-/* Ngre kartën pak lart kur përdoruesi kalon me maus. */
 .karta-pajisjes:hover {
     transform: translateY(-6px);
-    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
 }
 
-/* Fsheh kartat që nuk i përkasin kategorisë së zgjedhur. */
-.karta-pajisjes.fshehur {
+/* KLASA E FILTRIMIT - PERPUTHET ME JAVASCRIPT */
+.karta-pajisjes.hide {
     display: none;
 }
-
