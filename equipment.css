@@ -178,3 +178,174 @@ main { flex: 1; }
 .karta-pajisjes.hide {
     display: none;
 }
+
+.imazhi-kartes {
+    position: relative;
+    height: 200px;
+    overflow: hidden;
+}
+
+.imazhi-kartes img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.numri-imazhit {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background: #4b5320;
+    padding: 3px 10px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.permbajtja-kartes {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 19px;
+}
+
+.kategoria-kartes,
+#kategoriaDritares {
+    align-self: flex-start;
+    background: #4b5320;
+    padding: 3px 10px;
+    border-radius: 4px;
+    font-size: 12px;
+    margin-bottom: 10px;
+}
+
+.permbajtja-kartes h3,
+.teksti-dritares h2,
+.teksti-dritares h3 {
+    color: #c2b280;
+    margin-bottom: 6px;
+}
+
+.permbajtja-kartes p {
+    color: #d0d0d0;
+    font-size: 14px;
+}
+
+.butoni-detajeve {
+    margin-top: auto;
+    padding: 10px;
+    background: transparent;
+    border: 1px solid #c2b280;
+    color: #c2b280;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.butoni-detajeve:hover {
+    background: #c2b280;
+    color: #1a1d1a;
+}
+
+/* DETAJET */
+.dritarja-detajeve {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.8);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    padding: 16px;
+}
+
+/* KLASA ACTIVE - PERPUTHET ME JAVASCRIPT */
+.dritarja-detajeve.active {
+    display: flex;
+}
+
+.permbajtja-detajeve {
+    position: relative;
+    width: 90%;
+    max-width: 650px;
+    max-height: 90vh;
+    overflow-y: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 24px;
+    padding: 24px;
+    background: #262b26;
+    border: 2px solid #c2b280;
+    border-radius: 8px;
+}
+
+.permbajtja-detajeve > img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.teksti-dritares ul {
+    padding-left: 19px;
+    margin-top: 6px;
+}
+
+.mbyll-dritaren {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    background: transparent;
+    border: none;
+    color: #f0f0f0;
+    font-size: 26px;
+    cursor: pointer;
+}
+
+/* FUNDI I FAQES */
+.fundi-faqes {
+    text-align: center;
+    padding: 24px;
+    background: #1a1d1a;
+    border-top: 3px solid #4b5320;
+    color: #b0b5b0;
+}
+
+.fundi-faqes h3 {
+    color: #f0f0f0;
+    margin-bottom: 6px;
+}
+
+/* FOKUSI */
+a:focus-visible,
+button:focus-visible {
+    outline: 2px solid #c2b280;
+    outline-offset: 2px;
+}
+
+/* PERSHTATJA ME EKRANE */
+@media (max-width: 800px) {
+    .rrjeti-pajisjeve {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .shiriti-navigimit {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .lidhjet-navigimit {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+}
+
+@media (max-width: 520px) {
+    .rrjeti-pajisjeve,
+    .permbajtja-detajeve {
+        grid-template-columns: 1fr;
+    }
+
+    .pjesa-kryesore h1 { font-size: 26px; }
+}
