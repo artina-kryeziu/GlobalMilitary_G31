@@ -78,17 +78,14 @@ main { flex: 1; }
     min-height: 450px;
     margin: 48px auto 0;
     padding: 75px 36px;
-
     display: flex;
     flex-direction: column;
     justify-content: center;
     text-align: left;
 
-    background-color: #1e241e;
-    background-image: url("photo-equipment/background.png");
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.75)),
+        url("photo-equipment/background.png") center / cover no-repeat;
 
     border: 1px solid #4b5320;
     border-radius: 8px;
