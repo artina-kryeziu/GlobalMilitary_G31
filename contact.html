@@ -24,3 +24,61 @@
             </nav>
         </div>
     </header>
+
+    <main>
+        <!-- Kontakti dhe formulari -->
+        <section class="kontakti-kryesor">
+            <div class="permbajtja-kontaktit">
+                <div class="teksti-kontaktit">
+                    <p class="mbishkrimi-kontaktit">GLOBAL MILITARY</p>
+                    <h1>BËHU PJESË E GLOBAL MILITARY</h1>
+                    <div class="vija-kontaktit"></div>
+                    <h2>Keni interesim për botën ushtarake? Na kontaktoni për më shumë informacione.</h2>
+                    <p>Për çdo pyetje apo interesim, jemi këtu për t'ju ndihmuar.</p>
+                </div>
+
+                <div class="pjesa-aplikimit">
+                    <h2>APLIKO TANI</h2>
+                    <p>Plotësoni të dhënat tuaja.</p>
+                    <form id="formulari-aplikimit">
+                        <div>
+                            <label for="emri">Emri dhe mbiemri:</label>
+                            <input type="text" id="emri" name="emri" minlength="3" placeholder="Shkruani emrin dhe mbiemrin" required>
+                        </div>
+
+                        <div>
+                            <label for="email">Email adresa:</label>
+                            <input type="email" id="email" name="email" placeholder="shembull@email.com" required>
+                        </div>
+
+                        <div>
+                            <label for="telefoni">Numri i telefonit:</label>
+                            <input type="tel" id="telefoni" name="telefoni" placeholder="+383 44 000 000" required>
+                        </div>
+
+                        <div>
+                            <label for="qyteti">Qyteti:</label>
+                            <input type="text" id="qyteti" name="qyteti" placeholder="p.sh. Prishtinë" required>
+                        </div>
+
+                        <div>
+                            <label for="interesimi">Lloji i interesimit:</label>
+                            <select id="interesimi" name="interesimi" required>
+                                <option value="">Zgjidhni interesimin</option>
+                                <option value="Informacione">Informacione</option>
+                                <option value="Aplikim">Aplikim</option>
+                                <option value="Pyetje">Pyetje tjetër</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label for="mesazhi">Mesazhi juaj:</label>
+                            <textarea id="mesazhi" name="mesazhi" minlength="10" placeholder="Shkruani mesazhin tuaj..." rows="4" required></textarea>
+                        </div>
+
+                        <button type="submit">DËRGO MESAZHIN</button>
+                        <p id="mesazhi-konfirmimit"></p>
+                    </form>
+                </div>
+            </div>
+        </section>
