@@ -8,6 +8,7 @@
 html { scroll-behavior: smooth; }
 
 body {
+
     font-family: Arial, sans-serif;
     background: linear-gradient(135deg, #121412, #1e241e);
     color: #f0f0f0;
@@ -160,6 +161,7 @@ main { flex: 1; }
 }
 
 .karta-pajisjes {
+    background-image: url(photo-equipment/background.png);
     display: flex;
     flex-direction: column;
     background: #262b26;
