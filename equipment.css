@@ -161,13 +161,10 @@ main { flex: 1; }
 }
 
 .karta-pajisjes {
+    
     display: flex;
     flex-direction: column;
-    background-color: #262b26;
-    background-image: url("photo-equipment/background.png");
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
+    background: #262b26;
     border: 1px solid #3a423a;
     border-radius: 8px;
     overflow: hidden;
