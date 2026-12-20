@@ -69,3 +69,60 @@ const teDhenat = {
         informacione: ["Kategoria: Pajisje mjekësore", "Përdoren për ndihmën e parë", "Përfshijnë mjete shëndetësore", "Ndihmojnë në situata emergjente"]
     }
 };
+// Dritarja e detajeve
+const dritarja = document.getElementById("dritarjaDetajeve");
+const mbyllja = document.getElementById("mbyllDritaren");
+const imazhi = document.getElementById("imazhiDritares");
+const titulli = document.getElementById("titulliDritares");
+const kategoria = document.getElementById("kategoriaDritares");
+const pershkrimi = document.getElementById("pershkrimiDritares");
+const lista = document.getElementById("informacionetDritares");
+
+
+// HAPJA E DETAJEVE
+document.querySelectorAll(".butoni-detajeve").forEach(buton => {
+    buton.addEventListener("click", () => {
+        const karta = buton.closest(".karta-pajisjes");
+        const emri = karta.querySelector("h3").textContent.trim();
+        const foto = karta.querySelector("img");
+        const teDhena = teDhenat[emri];
+
+        if (!teDhena) {
+            alert("Nuk u gjetën informacione për këtë pajisje.");
+            return;
+        }
+
+        imazhi.src = foto.src;
+        imazhi.alt = emri;
+        titulli.textContent = emri;
+        kategoria.textContent = karta.querySelector(".kategoria-kartes").textContent;
+        pershkrimi.textContent = teDhena.pershkrimi;
+
+        lista.innerHTML = "";
+        teDhena.informacione.forEach(info => {
+            const elementi = document.createElement("li");
+            elementi.textContent = info;
+            lista.appendChild(elementi);
+        });
+
+        dritarja.classList.add("active");
+        document.body.style.overflow = "hidden";
+    });
+});
+
+
+// MBYLLJA E DETAJEVE
+function mbyllDritaren() {
+    dritarja.classList.remove("active");
+    document.body.style.overflow = "";
+}
+
+mbyllja.addEventListener("click", mbyllDritaren);
+
+dritarja.addEventListener("click", event => {
+    if (event.target === dritarja) mbyllDritaren();
+});
+
+document.addEventListener("keydown", event => {
+    if (event.key === "Escape") mbyllDritaren();
+});
