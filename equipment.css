@@ -308,14 +308,7 @@ main { flex: 1; }
     cursor: pointer;
 }
 
-/* FUNDI I FAQES */
-.fundi-faqes {
-    text-align: center;
-    padding: 24px;
-    background: #1a1d1a;
-    border-top: 3px solid #4b5320;
-    color: #b0b5b0;
-}
+footer { text-align: center; padding: 1.5rem; background-color: #1a1d1a; color: #b0b5b0; }
 
 .fundi-faqes h3 {
     color: #f0f0f0;
