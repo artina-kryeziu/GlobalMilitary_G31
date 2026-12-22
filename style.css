@@ -99,3 +99,120 @@ main {
     top: 0; left: 0; right: 0; bottom: 0;
     background-color: rgba(18, 20, 18, 0.72);
 }
+.permbajtja-kryesore {
+    position: relative;
+    z-index: 2;
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 4rem 0;
+    animation: shfaqje 0.8s ease;
+}
+
+@keyframes shfaqje {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.teksti-hyres,
+.teksti-siper-titullit,
+.teksti-permbylles p {
+    color: #c2b280;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 0.8rem;
+}
+
+.permbajtja-kryesore h1 {
+    font-size: 56px;
+    line-height: 1.15;
+    letter-spacing: 2px;
+}
+
+.permbajtja-kryesore h1 span,
+.titulli-rreth-nesh h2 span {
+    color: #c2b280;
+}
+
+.vija-kryesore,
+.vija-ndares {
+    width: 70px;
+    height: 4px;
+    background-color: #4b5320;
+    margin: 1.2rem 0;
+}
+
+.vija-ndares {
+    margin: 1.2rem auto;
+}
+
+.pershkrimi-kryesor {
+    max-width: 550px;
+    color: #e0e0e0;
+    font-size: 17px;
+}
+
+/* Seksioni Rreth nesh */
+.rreth-global-military {
+    padding: 5rem 0;
+    position: relative;
+    display: flex;
+    align-items: center;
+    background: url("rreth-nesh.jpg") center / cover no-repeat;
+    border-bottom: 2px solid #4b5320;
+}
+
+.mbulesa-rreth-nesh,
+.mbulesa-permbyllese {
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background-color: rgba(18, 20, 18, 0.85);
+}
+
+.permbajtja-rreth-nesh {
+    position: relative;
+    z-index: 2;
+    width: 90%;
+    max-width: 1000px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.titulli-rreth-nesh {
+    cursor: pointer;
+}
+
+.titulli-rreth-nesh h2,
+.teksti-permbylles h2 {
+    font-size: 32px;
+    letter-spacing: 1.5px;
+}
+
+.titulli-rreth-nesh:hover h2 span {
+    color: #ffffff;
+    transition: color 0.3s ease;
+}
+
+/* Teksti qe shfaqet pas klikimit */
+.teksti-rreth-nesh {
+    max-width: 800px;
+    margin: 0 auto;
+    max-height: 0;
+    opacity: 0;
+    overflow: hidden;
+    visibility: hidden;
+    transition: max-height 0.6s ease, opacity 0.5s ease, margin 0.5s ease;
+}
+
+.teksti-rreth-nesh.shfaqet {
+    max-height: 500px;
+    opacity: 1;
+    visibility: visible;
+    margin-top: 1.5rem;
+}
+
+.teksti-rreth-nesh p {
+    color: #e0e0e0;
+    margin-bottom: 1rem;
+}
