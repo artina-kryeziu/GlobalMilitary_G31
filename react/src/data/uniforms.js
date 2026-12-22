@@ -1,0 +1,149 @@
+export const uniformat = [
+  {
+    id: 1,
+    shteti: "Kosovë (FSK)",
+    modeli: "Digital Woodland",
+    terreni: "Pyll",
+    viti: 2012,
+    pesha: 1.85,
+    imazhi: "/images/fsk.webp",
+    alt: "Ushtar i Forcës së Sigurisë së Kosovës me uniformën kamuflazh Digital Woodland në terren malor",
+    detajet: "Uniforma standarde e Forcës së Sigurisë së Kosovës, e dizajnuar për terrenet malore dhe pyjore të Ballkanit me teknologji moderne të fshehjes."
+  },
+  {
+    id: 2,
+    shteti: "Shqipëri (FARSH)",
+    modeli: "Albanian MultiCam",
+    terreni: "Multicam",
+    viti: 2016,
+    pesha: 1.80,
+    imazhi: "/images/farsh.webp",
+    alt: "Ushtar i Forcave të Armatosura të Shqipërisë me uniformën kamuflazh Albanian MultiCam",
+    detajet: "Uniforma moderne e Forcave të Armatosura të Republikës së Shqipërisë, e përshtatur për operacione të përbashkëta me standardet e NATO-s."
+  },
+  {
+    id: 3,
+    shteti: "SHBA (US Army)",
+    modeli: "OCP Scorpion W2",
+    terreni: "Multicam",
+    viti: 2015,
+    pesha: 1.75,
+    imazhi: "/images/shba.jpg",
+    alt: "Ushtar i ushtrisë së SHBA-së me uniformën kamuflazh OCP Scorpion W2",
+    detajet: "Operational Camouflage Pattern zëvendësoi modelin UCP. Ofron përshtatje të shkëlqyer në mjedise të ndryshme gjeografike dhe rezistencë ndaj flakës."
+  },
+  {
+    id: 4,
+    shteti: "Gjermani (Bundeswehr)",
+    modeli: "Flecktarn 5-Color",
+    terreni: "Pyll",
+    viti: 1990,
+    pesha: 2.05,
+    imazhi: "/images/gjermani.jpg",
+    alt: "Ushtar gjerman me uniformën kamuflazh Flecktarn 5-Color në terren malor",
+    detajet: "Një nga modelet më efektive me pika (5 ngjyra) që thyen konturet e trupit të njeriut në pyjet e dendura evropiane."
+  },
+  {
+    id: 5,
+    shteti: "Britani e Madhe",
+    modeli: "MTP (Multi-Terrain)",
+    terreni: "Multicam",
+    viti: 2010,
+    pesha: 1.80,
+    imazhi: "/images/mtp.jpg",
+    alt: "Ushtar britanik me uniformën kamuflazh MTP Multi-Terrain",
+    detajet: "Kombinon format tradicionale britanike DPM me spektrin e ngjyrave MultiCam për operacione në terrene të përziera."
+  },
+  {
+    id: 6,
+    shteti: "SHBA (USMC)",
+    modeli: "Desert MARPAT",
+    terreni: "Shkretëtirë",
+    viti: 2002,
+    pesha: 1.70,
+    imazhi: "/images/usmc.jpg",
+    alt: "Ushtar i marinës së SHBA-së me uniformën kamuflazh Desert MARPAT në shkretëtirë",
+    detajet: "Kamuflazh dixhital i dizajnuar posaçërisht për operacione në shkretëtirë dhe zona aride me mikropikselë që imitojnë rërën."
+  },
+  {
+    id: 7,
+    shteti: "Spanjë",
+    modeli: "Pixelado Árido",
+    terreni: "Shkretëtirë",
+    viti: 2009,
+    pesha: 1.65,
+    imazhi: "/images/spanje.jpg",
+    alt: "Ushtar spanjoll me uniformën dixhitale të shkretëtirës Pixelado Árido",
+    detajet: "Versioni i shkretëtirës me dizajn digjital i ushtrisë spanjolle, i optimizuar për temperaturat e larta dhe terrenet shkëmbore."
+  },
+  {
+    id: 8,
+    shteti: "Suedi",
+    modeli: "M90K Winter / Snow",
+    terreni: "Dimër",
+    viti: 1990,
+    pesha: 2.35,
+    imazhi: "/images/suedi.jpg",
+    alt: "Ushtar suedez me uniformën dimërore M90K Winter në terren me borë",
+    detajet: "Dizajn gjeometrik me forma të mprehta bardhë e gri, i ndërtuar për fshehje optimale dhe izolim termik në kushte bore dhe akulli."
+  },
+  {
+    id: 9,
+    shteti: "Finlandë",
+    modeli: "M05 Snow Camouflage",
+    terreni: "Dimër",
+    viti: 2007,
+    pesha: 2.25,
+    imazhi: "/images/finlade.jpg",
+    alt: "Ushtar finlandez me uniformën kamuflazh dimërore M05 Snow Camouflage",
+    detajet: "Model i zhvilluar nga fotografia e pyjeve finlandeze në dimër, shumë efektiv në mjedise sub-arktike."
+  },
+  {
+    id: 10,
+    shteti: "Kanada",
+    modeli: "CADPAT TW (Temperate Woodland)",
+    terreni: "Pyll",
+    viti: 1997,
+    pesha: 1.90,
+    imazhi: "/images/kanada.jpg",
+    alt: "Ushtar kanadez me uniformën kamuflazh dixhitale pyjore CADPAT TW",
+    detajet: "Kamuflazhi i parë dixhital i prodhuar në masë në botë, i cili zvogëlon dukshmërinë përmes pajisjeve të shikimit natën."
+  },
+  {
+    id: 11,
+    shteti: "Australi",
+    modeli: "AMCU (Australian MultiCam)",
+    terreni: "Shkretëtirë",
+    viti: 2014,
+    pesha: 1.75,
+    imazhi: "/images/australi.jpg",
+    alt: "Ushtar australian me uniformën kamuflazh AMCU në terren shkëmbor",
+    detajet: "Përshtatje e veçantë e MultiCam-it për terrenet e thata, shkëmbore dhe shkurret e kontinentit australian."
+  },
+  {
+    id: 12,
+    shteti: "Njësi Speciale (NATO)",
+    modeli: "Tactical Night / Urban",
+    terreni: "Urban",
+    viti: 2018,
+    pesha: 1.95,
+    imazhi: "/images/nato.jpg",
+    alt: "Pjesëtar i njësisë speciale me uniformë taktike të errët për operacione urbane",
+    detajet: "Uniformë taktike me ngjyra të errëta dhe mbrojtje të integruar në gjunjë dhe bërryla për operacione urbane dhe ndërhyrje të shpejta."
+  }
+];
+
+export const tabelaMaterialeve = [
+  { shteti: "Kosovë (FSK)", modeli: "Digital Woodland", perberja: "50% Najlon, 50% Pambuk (NYCO Ripstop)", rezistenca: "E lartë (Kundër grisjes dhe lagështisë)", antiIR: "Po" },
+  { shteti: "Shqipëri (FARSH)", modeli: "Albanian MultiCam", perberja: "50% Najlon, 50% Pambuk Ripstop", rezistenca: "E lartë (Standard NATO)", antiIR: "Po" },
+  { shteti: "SHBA (US Army)", modeli: "OCP Scorpion W2", perberja: "50% Najlon, 50% Pambuk / FR Rayon", rezistenca: "E lartë (Rezistente ndaj flakës - FR)", antiIR: "Po (Standard i lartë)" },
+  { shteti: "Gjermani (Bundeswehr)", modeli: "Flecktarn 5-Color", perberja: "65% Pambuk, 35% Poliestër", rezistenca: "Mesatare (E trajtuar kundër ujit)", antiIR: "Po" },
+  { shteti: "Britani e Madhe", modeli: "MTP (Multi-Terrain Pattern)", perberja: "70% Pambuk, 30% Poliestër", rezistenca: "E lartë (Tharje e shpejtë)", antiIR: "Po" },
+  { shteti: "SHBA (USMC)", modeli: "Desert MARPAT", perberja: "50% Najlon, 50% Pambuk Twill", rezistenca: "E lartë (Mbrojtje termike)", antiIR: "Po" },
+  { shteti: "Spanjë", modeli: "Pixelado Árido", perberja: "65% Poliestër, 35% Pambuk", rezistenca: "Mesatare (Ajrosje e lartë)", antiIR: "Po" },
+  { shteti: "Suedi", modeli: "M90K Winter / Snow", perberja: "50% Poliestër, 50% Pambuk + Gore-Tex", rezistenca: "Shumë e lartë (Izolim arktik dhe kundër ujit)", antiIR: "Po" },
+  { shteti: "Finlandë", modeli: "M05 Snow Camouflage", perberja: "70% Poliestër, 30% Pambuk (Shtresë e jashtme)", rezistenca: "Shumë e lartë (Kundër erës dhe borës)", antiIR: "Po" },
+  { shteti: "Kanada", modeli: "CADPAT TW", perberja: "50% Najlon, 50% Pambuk Ripstop", rezistenca: "E lartë (Trajtim kundër lagështisë)", antiIR: "Po (Standard i avancuar)" },
+  { shteti: "Australi", modeli: "AMCU", perberja: "50% Najlon, 50% Pambuk Ripstop", rezistenca: "E lartë (Rezistente ndaj nxehtësisë)", antiIR: "Po" },
+  { shteti: "Njësi Speciale (NATO)", modeli: "Tactical Night / Urban", perberja: "Nomex® IIIA / Kevlar® të përforcuar", rezistenca: "Shumë e lartë (Rezistente ndaj zjarrit)", antiIR: "Po" }
+];
