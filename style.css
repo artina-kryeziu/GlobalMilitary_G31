@@ -216,3 +216,112 @@ main {
     color: #e0e0e0;
     margin-bottom: 1rem;
 }
+/* Pjesa permbyllese */
+.pjesa-permbyllese {
+    padding: 4rem 0;
+    position: relative;
+    background: url("ballina.jpg") center / cover no-repeat;
+}
+
+.permbajtja-permbyllese {
+    position: relative;
+    z-index: 2;
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+}
+
+.butoni-aplikimit {
+    display: inline-block;
+    padding: 0.8rem 1.8rem;
+    background-color: #4b5320;
+    color: #f0f0f0;
+    text-decoration: none;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    border: 1px solid #c2b280;
+    border-radius: 4px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.butoni-aplikimit:hover {
+    background-color: #c2b280;
+    color: #1a1d1a;
+}
+
+/* Fokusi me tastierë */
+a:focus-visible {
+    outline: 2px solid #c2b280;
+    outline-offset: 2px;
+    border-radius: 4px;
+}
+
+/* Fundi i faqes (identik me uniforms.css) */
+.fundi-i-faqes {
+    background-color: #1a1d1a;
+    border-top: 3px solid #4b5320;
+    text-align: center;
+    padding: 1.5rem;
+    color: #b0b5b0;
+}
+
+.logoja-fundit {
+    color: #f0f0f0;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.motoja-faqes {
+    margin-top: 0.5rem;
+    font-size: 14px;
+}
+
+.te-drejtat {
+    font-size: 13px;
+    margin-top: 0.8rem;
+}
+
+/* Pershtatja per tablet & mobile */
+@media (max-width: 800px) {
+    .permbajtja-e-kokes,
+    .permbajtja-permbyllese {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .lista-e-menyse {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 1rem;
+    }
+
+    .vija-kryesore {
+        margin: 1.2rem auto;
+    }
+
+    .pershkrimi-kryesor {
+        margin: 0 auto;
+    }
+}
+
+@media (max-width: 520px) {
+    .permbajtja-kryesore h1 {
+        font-size: 36px;
+    }
+
+    .titulli-rreth-nesh h2,
+    .teksti-permbylles h2 {
+        font-size: 24px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .permbajtja-kryesore { animation: none; }
+    .lista-e-menyse a, .butoni-aplikimit, .teksti-rreth-nesh { transition: none; }
+}
