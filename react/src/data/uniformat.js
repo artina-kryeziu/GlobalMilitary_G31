@@ -94,7 +94,7 @@ export const uniformat = [
     terreni: "Dimër",
     viti: 2007,
     pesha: 2.25,
-    imazhi: "/images/finlade.jpg",
+    imazhi: "/images/finlande.jpg",
     alt: "Ushtar finlandez me uniformën kamuflazh dimërore M05 Snow Camouflage",
     detajet: "Model i zhvilluar nga fotografia e pyjeve finlandeze në dimër, shumë efektiv në mjedise sub-arktike."
   },
