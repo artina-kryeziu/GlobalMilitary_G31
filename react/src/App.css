@@ -35,3 +35,60 @@ body {
   font-size: 28px;
   font-weight: 700;
 }
+
+.karta-ushtarake {
+  background-color: #262b26 !important;
+  color: #f0f0f0 !important;
+  border: 1px solid #3a423a !important;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.karta-ushtarake:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5) !important;
+}
+
+.etiketa-ushtarake {
+  background-color: #4b5320 !important;
+  font-weight: 600;
+}
+
+.btn-filter {
+  background-color: #1a1d1a !important;
+  color: #f0f0f0 !important;
+  border: 1px solid #4b5320 !important;
+}
+
+.btn-filter:hover, .btn-filter.aktive {
+  background-color: #6b762e !important;
+}
+
+.btn-detajet {
+  background-color: transparent !important;
+  border: 1px solid #c2b280 !important;
+  color: #c2b280 !important;
+}
+
+.btn-detajet:hover {
+  background-color: #c2b280 !important;
+  color: #1a1d1a !important;
+  font-weight: 700;
+}
+
+.kutia-erret {
+  background-color: #262b26;
+  padding: 1.5rem;
+  border-radius: 8px;
+  border: 1px solid #3a423a;
+}
+
+.modal-ushtarak {
+  background-color: #262b26 !important;
+  color: #f0f0f0 !important;
+  border: 2px solid #c2b280 !important;
+}
+
+.form-control::placeholder {
+  color: #8c968c !important;
+  opacity: 1;
+}
