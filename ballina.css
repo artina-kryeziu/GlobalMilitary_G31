@@ -159,7 +159,7 @@ main {
     position: relative;
     display: flex;
     align-items: center;
-    background: url("rreth-nesh.jpg") center / cover no-repeat;
+    background: url("imazhe-home/rreth-nesh.jpg") center / cover no-repeat;
     border-bottom: 2px solid #4b5320;
 }
 
@@ -220,7 +220,7 @@ main {
 .pjesa-permbyllese {
     padding: 4rem 0;
     position: relative;
-    background: url("ballina.jpg") center / cover no-repeat;
+    background: url("imazhe-home/kontakt.jpg") center / cover no-repeat;
 }
 
 .permbajtja-permbyllese {
