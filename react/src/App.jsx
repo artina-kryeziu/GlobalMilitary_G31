@@ -110,8 +110,56 @@ function App() {
           )}
         </section>
 
+        <section id="tabela" className="mb-5">
+          <div className="d-flex justify-content-between align-items-center mb-3 flex-wrap gap-2">
+            <h2 className="h4 mb-0">Krahasimi Teknik i Materialeve</h2>
+            <Button className="btn-filter" onClick={() => setShfaqTabelen(!shfaqTabelen)}>
+              {shfaqTabelen ? 'Fshih Tabelën' : 'Shfaq Tabelën'}
+            </Button>
+          </div>
+
+          <Collapse in={shfaqTabelen}>
+            <div>
+              <Table responsive bordered hover variant="dark">
+                <thead>
+                  <tr>
+                    <th style={{ backgroundColor: '#4b5320' }}>Shteti / Forca</th>
+                    <th style={{ backgroundColor: '#4b5320' }}>Modeli i Kamuflazhit</th>
+                    <th style={{ backgroundColor: '#4b5320' }}>Përbërja e Materialit</th>
+                    <th style={{ backgroundColor: '#4b5320' }}>Rezistenca</th>
+                    <th style={{ backgroundColor: '#4b5320' }}>Anti-IR</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {tabelaMaterialeve.map((r, i) => (
+                    <tr key={i}>
+                      <td>{r.shteti}</td>
+                      <td>{r.modeli}</td>
+                      <td>{r.perberja}</td>
+                      <td>{r.rezistenca}</td>
+                      <td>{r.antiIR}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </Table>
+            </div>
+          </Collapse>
+        </section>
+
+        <aside className="kutia-erret mb-5" style={{ borderLeft: '4px solid #c2b280' }}>
+          <h3 className="h5" style={{ color: '#c2b280' }}>A e dini se?</h3>
+          <p className="mb-0">Shumica e uniformave të NATO-s përdorin përzierjen <strong>NYCO Ripstop</strong> (50% Najlon, 50% Pambuk) për rezistencë të lartë pa penguar ajrosjen.</p>
+        </aside>
+
           <FormaSugjerimeve />
       </Container>
+
+       <ModaliDetajeve uniforma={uniformaZgjedhur} onMbyll={() => setUniformaZgjedhur(null)} />
+
+      <footer className="text-center py-4 mt-auto" style={{ backgroundColor: '#1a1d1a', color: '#b0b5b0' }}>
+        © 2026 Global Military Project - FIEK, Universiteti i Prishtinës.
+      </footer>
+
     </>
   );
 }
