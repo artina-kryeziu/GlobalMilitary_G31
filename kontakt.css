@@ -1,0 +1,320 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #121412, #1e241e);
+    color: #f0f0f0;
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+/* NAVIGIMI (identik me uniforms.css & index.css) */
+.koka-e-faqes {
+    width: 100%;
+    background-color: #1a1d1a;
+    border-bottom: 3px solid #4b5320;
+    padding: 1rem 0;
+}
+
+.permbajtja-e-kokes {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.logoja {
+    color: #f0f0f0;
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-decoration: none;
+}
+
+.logoja span,
+.logoja-fundit span {
+    color: #c2b280;
+}
+
+.lista-e-menyse {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    list-style: none;
+}
+
+.lista-e-menyse a {
+    color: #f0f0f0;
+    text-decoration: none;
+    font-weight: 700;
+    padding: 0.5rem;
+    transition: color 0.3s ease;
+}
+
+.lista-e-menyse a:hover,
+.lista-e-menyse a.aktive {
+    color: #c2b280;
+}
+
+/* PJESA KRYESORE */
+.kontakti-kryesor {
+    background: linear-gradient(rgba(18, 20, 18, 0.85), rgba(30, 36, 30, 0.92)), url("kontakt.jpg") center / cover no-repeat;
+    padding: 4rem 0;
+    border-bottom: 2px solid #4b5320;
+}
+
+.permbajtja-kontaktit {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 3rem;
+}
+
+/* TEKSTI MAJTAS */
+.mbishkrimi-kontaktit,
+.titulli-menyra-kontaktit p {
+    color: #c2b280;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 0.8rem;
+}
+
+.teksti-kontaktit h1 {
+    font-size: 40px;
+    line-height: 1.2;
+    margin-bottom: 1.2rem;
+}
+
+.vija-kontaktit {
+    width: 70px;
+    height: 4px;
+    background-color: #4b5320;
+    margin-bottom: 1.5rem;
+}
+
+.teksti-kontaktit h2 {
+    font-size: 20px;
+    color: #e0e0e0;
+    margin-bottom: 1rem;
+}
+
+.teksti-kontaktit p:last-child {
+    color: #b0b5b0;
+}
+
+/* FORMULARI */
+.pjesa-aplikimit {
+    background-color: #262b26;
+    border: 1px solid #4b5320;
+    border-radius: 8px;
+    padding: 2rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.pjesa-aplikimit h2 {
+    color: #c2b280;
+    font-size: 26px;
+    margin-bottom: 0.4rem;
+}
+
+.pjesa-aplikimit > p {
+    color: #b0b5b0;
+    margin-bottom: 1.5rem;
+    font-size: 15px;
+}
+
+/* FUSHAT */
+.pjesa-aplikimit form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+
+.pjesa-aplikimit form label {
+    display: block;
+    margin-bottom: 0.3rem;
+    color: #c2b280;
+    font-size: 14px;
+}
+
+.pjesa-aplikimit input,
+.pjesa-aplikimit select,
+.pjesa-aplikimit textarea {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid #4b5320;
+    border-radius: 4px;
+    background-color: #1a1d1a;
+    color: #f0f0f0;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+}
+
+/* Fusha e mesazhit zë 2 kolona */
+.pjesa-aplikimit form div:last-of-type {
+    grid-column: 1 / 3;
+}
+
+/* BUTONI */
+.pjesa-aplikimit button {
+    grid-column: 1 / 3;
+    width: 100%;
+    padding: 0.9rem;
+    background-color: #4b5320;
+    color: #f0f0f0;
+    border: 1px solid #c2b280;
+    border-radius: 4px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.pjesa-aplikimit button:hover {
+    background-color: #c2b280;
+    color: #1a1d1a;
+}
+
+#mesazhi-konfirmimit {
+    grid-column: 1 / 3;
+    color: #c2b280;
+    font-weight: 700;
+}
+
+/* MËNYRAT E KONTAKTIT */
+.seksioni-menyra-kontaktit {
+    padding: 4rem 0;
+    text-align: center;
+}
+
+.titulli-menyra-kontaktit h2 {
+    font-size: 28px;
+    margin-bottom: 2.5rem;
+}
+
+.karta-kontaktit {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.5rem;
+}
+
+.karta-menyres-kontaktit {
+    background-color: #262b26;
+    padding: 2rem 1.5rem;
+    border: 1px solid #3a423a;
+    border-bottom: 4px solid #4b5320;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.karta-menyres-kontaktit:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+}
+
+.karta-menyres-kontaktit h3 {
+    color: #c2b280;
+    margin-bottom: 0.5rem;
+}
+
+/* FOKUSI ME TASTIERË */
+a:focus-visible,
+button:focus-visible,
+input:focus,
+select:focus,
+textarea:focus {
+    outline: 2px solid #c2b280;
+    outline-offset: 2px;
+}
+
+/* FUNDI I FAQES */
+.fundi-i-faqes {
+    background-color: #1a1d1a;
+    border-top: 3px solid #4b5320;
+    text-align: center;
+    padding: 1.5rem;
+    color: #b0b5b0;
+}
+
+.logoja-fundit {
+    color: #f0f0f0;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.motoja-faqes {
+    margin-top: 0.5rem;
+    font-size: 14px;
+}
+
+.te-drejtat {
+    font-size: 13px;
+    margin-top: 0.8rem;
+}
+
+/* PËRSHTATJA PËR TABLET & MOBILE */
+@media (max-width: 800px) {
+    .permbajtja-e-kokes {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .lista-e-menyse {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 1rem;
+    }
+
+    .permbajtja-kontaktit {
+        grid-template-columns: 1fr;
+    }
+
+    .karta-kontaktit {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 520px) {
+    .pjesa-aplikimit form,
+    .karta-kontaktit {
+        grid-template-columns: 1fr;
+    }
+
+    .pjesa-aplikimit form div:last-of-type,
+    .pjesa-aplikimit button,
+    #mesazhi-konfirmimit {
+        grid-column: 1 / 2;
+    }
+
+    .teksti-kontaktit h1 {
+        font-size: 30px;
+    }
+}
