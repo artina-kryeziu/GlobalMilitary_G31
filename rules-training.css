@@ -96,7 +96,7 @@ main { flex: 1; }
 }
 
 .seksioni { padding: 3rem 0; }
-.seksioni.i-erret { background-color: rgba(26, 29, 26, 0.6); }
+.seksioni.i-erret { background-color: transparent; }
 
 .brenda-seksionit {
     width: 90%;
