@@ -256,10 +256,11 @@ textarea:focus {
 /* FUNDI I FAQES */
 .fundi-i-faqes {
     background-color: #1a1d1a;
-    border-top: 3px solid #4b5320;
-    text-align: center;
-    padding: 1.5rem;
     color: #b0b5b0;
+    text-align: center;
+    padding: 1rem 0;
+    width: 100%;
+    margin-top: auto;
 }
 
 .logoja-fundit {
