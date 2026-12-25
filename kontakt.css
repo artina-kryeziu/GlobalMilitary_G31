@@ -76,7 +76,7 @@ main {
 
 /* PJESA KRYESORE */
 .kontakti-kryesor {
-    background: linear-gradient(rgba(18, 20, 18, 0.85), rgba(30, 36, 30, 0.92)), url("kontakt.jpg") center / cover no-repeat;
+    background: linear-gradient(rgba(18, 20, 18, 0.85), rgba(30, 36, 30, 0.92)), url("imazhe-home/kontakt.jpg") center / cover no-repeat;
     padding: 4rem 0;
     border-bottom: 2px solid #4b5320;
 }
