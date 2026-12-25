@@ -92,3 +92,41 @@ body {
   color: #8c968c !important;
   opacity: 1;
 }
+
+.btn-dergo {
+  background-color: #4b5320 !important;
+  border-color: #4b5320 !important;
+  color: #f0f0f0 !important;
+  transition: background-color 0.3s ease;
+}
+
+.btn-dergo:hover {
+  background-color: #6b762e !important;
+  border-color: #6b762e !important;
+}
+
+.tabela-ushtarake {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #262b26 !important;
+  color: #f0f0f0 !important;
+}
+
+.tabela-ushtarake th,
+.tabela-ushtarake td {
+  padding: 0.9rem !important;
+  text-align: left;
+  background-color: transparent !important;
+  color: #f0f0f0 !important;
+  border: none !important;
+  border-bottom: 1px solid #3a423a !important;
+}
+
+.tabela-ushtarake thead th {
+  background-color: #4b5320 !important;
+  font-weight: 700;
+}
+
+.tabela-ushtarake tbody tr:nth-child(even) {
+  background-color: rgba(255, 255, 255, 0.03) !important;
+}

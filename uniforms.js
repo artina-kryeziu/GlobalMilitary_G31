@@ -256,9 +256,10 @@ forma.addEventListener("submit", function(event) {
 
     const shteti = document.getElementById("shteti").value.trim();
     const modeli = document.getElementById("modeli").value.trim();
+    const terreni = document.getElementById("terreni").value;
     const pershkrimi = document.getElementById("pershkrimi").value.trim();
 
-    if (shteti.length < 2 || modeli.length < 2 || pershkrimi.length < 10) {
+    if (shteti.length < 3 || modeli.length < 2 || terreni === "" || pershkrimi.length < 10) {
         mesazhi.style.color = "#ff6b6b";
         mesazhi.textContent = "Gabim: Plotësoni të gjitha fushat saktë (përshkrimi min. 10 shkronja).";
         return;

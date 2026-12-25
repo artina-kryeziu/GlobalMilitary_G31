@@ -10,7 +10,7 @@ function FormaSugjerimeve() {
 
   const dergo = (e) => {
     e.preventDefault();
-    if (shteti.trim().length < 2 || modeli.trim().length < 2 || !terreni || pershkrimi.trim().length < 10) {
+    if (shteti.trim().length < 3 || modeli.trim().length < 2 || !terreni || pershkrimi.trim().length < 10) {
       setMesazhi({ lloji: 'danger', teksti: 'Gabim: Plotësoni të gjitha fushat saktë (përshkrimi min. 10 shkronja).' });
       return;
     }
@@ -58,9 +58,7 @@ function FormaSugjerimeve() {
           <Form.Control as="textarea" rows={3} value={pershkrimi} onChange={(e) => setPershkrimi(e.target.value)} style={stiliInput} />
         </Form.Group>
 
-        <Button type="submit" style={{ backgroundColor: '#4b5320', borderColor: '#4b5320' }}>
-          Dërgo Sugjerimin
-        </Button>
+       <Button type="submit" className="btn-dergo"> Dërgo Sugjerimin</Button>
 
         {mesazhi && <Alert variant={mesazhi.lloji} className="mt-3 mb-0">{mesazhi.teksti}</Alert>}
       </Form>

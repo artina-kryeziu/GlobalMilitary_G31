@@ -120,7 +120,7 @@ function App() {
 
           <Collapse in={shfaqTabelen}>
             <div>
-              <Table responsive bordered hover variant="dark">
+              <Table responsive className="tabela-ushtarake mb-0">
                 <thead>
                   <tr>
                     <th style={{ backgroundColor: '#4b5320' }}>Shteti / Forca</th>
