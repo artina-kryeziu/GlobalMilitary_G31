@@ -41,28 +41,27 @@ main { flex: 1; }
 .logoja {
     color: #f0f0f0;
     font-size: 28px;
-    font-weight: bold;
+    font-weight: 700;
     text-decoration: none;
     letter-spacing: 2px;
 }
 
-.logoja span,
-.fundi-faqes span,
-.pjesa-kryesore h1 span {
+.logoja span {
     color: #c2b280;
 }
 
 .lidhjet-navigimit {
     display: flex;
-    gap: 68px;
+    gap: 24px;
     list-style: none;
 }
 
 .lidhjet-navigimit a {
     color: #f0f0f0;
     text-decoration: none;
-    font-weight: bold;
-    transition: 0.3s;
+    font-weight: 700;
+    padding: 8px;
+    transition: color 0.3s ease;
 }
 
 .lidhjet-navigimit a:hover,
