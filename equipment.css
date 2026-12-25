@@ -54,7 +54,7 @@ main { flex: 1; }
 
 .lidhjet-navigimit {
     display: flex;
-    gap: 50px;
+    gap: 56px;
     list-style: none;
 }
 
