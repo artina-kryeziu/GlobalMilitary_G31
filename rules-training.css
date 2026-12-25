@@ -28,9 +28,9 @@ main { flex: 1; }
     max-width: 1200px;
     margin: 0 auto;
     display: flex;
-    flex-direction: column;
+    justify-content: space-between;
     align-items: center;
-    text-align: center;
+    flex-wrap: wrap;
     gap: 1rem;
 }
 
@@ -47,8 +47,6 @@ main { flex: 1; }
 .lista-e-menyse {
     list-style: none;
     display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
     gap: 1.5rem;
 }
 
@@ -201,7 +199,6 @@ a:focus-visible, button:focus-visible {
     text-align: center;
     padding: 1.5rem;
     background-color: #1a1d1a;
-    border-top: 3px solid #4b5320;
     color: #b0b5b0;
 }
 
@@ -209,9 +206,7 @@ a:focus-visible, button:focus-visible {
 
 @media (max-width: 800px) {
     .rrjeta-trajnimeve { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    .permbajtja-e-kokes { flex-direction: column; text-align: center; }
-    .lista-e-menyse { justify-content: center; flex-wrap: wrap; }
-    .koka-e-fazes { flex-wrap: wrap; }
+    .koka-e-fazes {flex-wrap: wrap;}
     .koka-e-fazes p { margin-left: 0; width: 100%; }
 }
 
