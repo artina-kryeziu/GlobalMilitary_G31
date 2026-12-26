@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Arkiva ushtarake me uniformat dhe kamuflazhet e ushtrive më moderne në botë.">
+    <title>Global Military - Uniformat Ushtarake</title>
+      <link rel="stylesheet" href="uniforms.css">
+      <script src="https://code.jquery.com/jquery-3.6.0.min.js" defer></script>
+</head>
+<body>
+      <header>
+        <div class="kutia">
+            <a href="index.html" class="logoja">GLOBAL <span>MILITARY</span></a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Ballina</a></li>
+                    <li><a href="uniforms.html" class="aktive">Uniformat</a></li>
+                    <li><a href="equipment.html">Pajisjet</a></li>
+                    <li><a href="rules-training.html">Trajnimet &amp; Rregullat</a></li>
+                    <li><a href="contact.html">Kontakti</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="kutia">
+        <section class="hyrja">
+            <h1>Evolucioni i Uniformave Ushtarake</h1>
+            <p>Eksploroni teknologjinë e kamuflazhit, materialet mbrojtëse dhe standardet e ushtrive më moderne në botë.</p>
+            <img src="images/military.webp" alt="Lloje të ndryshme të kamuflazhit ushtarak">
+        </section>
+
+        <section class="kontrollet">
+            <div>
+                <label for="kerkimi">Kërko sipas shtetit ose modelit:</label>
+                <input type="text" id="kerkimi" name="kerkimi" placeholder="p.sh. Kosovë, MultiCam...">
+            </div>
+            <div>
+                <button type="button" class="filter aktive" data-terreni="all">Të gjitha</button>
+                <button type="button" class="filter" data-terreni="Pyll">Pyll / Malor</button>
+                <button type="button" class="filter" data-terreni="Shkretëtirë">Shkretëtirë</button>
+                <button type="button" class="filter" data-terreni="Multicam">Multicam</button>
+                <button type="button" class="filter" data-terreni="Dimër">Dimër / Arktik</button>
+                <button type="button" class="filter" data-terreni="Urban">Urban / Taktik</button>
+            </div>
+        </section>
+
+        <p id="statistikat"></p>
+
+        <section id="rrjeti"></section>
+
+        <section>
+            <h2>Krahasimi Teknik i Materialeve</h2>
+            <button type="button" id="butoni-tabeles" class="filter">Shfaq / Fshih Tabelën</button>
+            <div id="tabela-kutia">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Shteti / Forca</th>
+                            <th>Modeli i Kamuflazhit</th>
+                            <th>Përbërja e Materialit</th>
+                            <th>Rezistenca (Zjarri / Uji)</th>
+                            <th>Mbrojtje Anti-IR</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Kosovë (FSK)</td>
+                            <td>Digital Woodland</td>
+                            <td>50% Najlon, 50% Pambuk (NYCO Ripstop)</td>
+                            <td>E lartë (Kundër grisjes dhe lagështisë)</td>
+                            <td>Po</td>
+                        </tr>
+                        <tr>
+                            <td>Shqipëri (FARSH)</td>
+                            <td>Albanian MultiCam</td>
+                            <td>50% Najlon, 50% Pambuk Ripstop</td>
+                            <td>E lartë (Standard NATO)</td>
+                            <td>Po</td>
+                        </tr>
+                        <tr>
+                            <td>SHBA (US Army)</td>
+                            <td>OCP Scorpion W2</td>
+                            <td>50% Najlon, 50% Pambuk / FR Rayon</td>
+                            <td>E lartë (Rezistente ndaj flakës - FR)</td>
+                            <td>Po (Standard i lartë)</td>
+                        </tr>
+                         <tr>
+                            <td>Gjermani (Bundeswehr)</td>
+                            <td>Flecktarn 5-Color</td>
+                            <td>65% Pambuk, 35% Poliestër</td>
+                            <td>Mesatare (E trajtuar kundër ujit)</td>
+                            <td>Po</td>
+                        </tr>
+                        <tr>
+                            <td>Britani e Madhe</td>
+                            <td>MTP (Multi-Terrain Pattern)</td>
+                            <td>70% Pambuk, 30% Poliestër</td>
+                            <td>E lartë (Tharje e shpejtë)</td>
+                            <td>Po</td>
+                        </tr>
+                        <tr>
+                            <td>SHBA (USMC)</td>
+                            <td>Desert MARPAT</td>
+                            <td>50% Najlon, 50% Pambuk Twill</td>
+                            <td>E lartë (Mbrojtje termike)</td>
+                            <td>Po</td>
+                        </tr>
+                        <tr>
+                            <td>Spanjë</td>
+                            <td>Pixelado Árido</td>
+                            <td>65% Poliestër, 35% Pambuk</td>
+                            <td>Mesatare (Ajrosje e lartë)</td>
+                            <td>Po</td>
+                        </tr>
+                        <tr>
+                            <td>Suedi</td>
+                            <td>M90K Winter / Snow</td>
+                            <td>50% Poliestër, 50% Pambuk + Gore-Tex</td>
+                            <td>Shumë e lartë (Izolim arktik dhe kundër ujit)</td>
+                            <td>Po</td>
+                        </tr>
+                        <tr>
+                            <td>Finlandë</td>
+                            <td>M05 Snow Camouflage</td>
+                            <td>70% Poliestër, 30% Pambuk (Shtresë e jashtme)</td>
+                            <td>Shumë e lartë (Kundër erës dhe borës)</td>
+                            <td>Po</td>
+                        </tr>
+                        <tr>
+                            <td>Kanada</td>
+                            <td>CADPAT TW</td>
+                            <td>50% Najlon, 50% Pambuk Ripstop</td>
+                            <td>E lartë (Trajtim kundër lagështisë)</td>
+                            <td>Po (Standard i avancuar)</td>
+                        </tr>
+                        <tr>
+                            <td>Australi</td>
+                            <td>AMCU</td>
+                            <td>50% Najlon, 50% Pambuk Ripstop</td>
+                            <td>E lartë (Rezistente ndaj nxehtësisë)</td>
+                            <td>Po</td>
+                        </tr>
+                        <tr>
+                            <td>Njësi Speciale (NATO)</td>
+                            <td>Tactical Night / Urban</td>
+                            <td>Nomex® IIIA / Kevlar® të përforcuar</td>
+                            <td>Shumë e lartë (Rezistente ndaj zjarrit)</td>
+                            <td>Po</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+        
+        <aside>
+            <h3>A e dini se?</h3>
+            <p>Shumica e uniformave të NATO-s përdorin përzierjen <strong>NYCO Ripstop</strong> (50% Najlon, 50% Pambuk) për rezistencë të lartë <em>pa penguar ajrosjen</em>.</p>
+        </aside>
+
+        <section>
+            <h2>Sugjero një Uniformë për Arkivën</h2>
+            <p><small>Të gjitha fushat e mëposhtme janë të detyrueshme për verifikim.</small></p>
+            <form id="forma" novalidate>
+                <div>
+                    <label for="shteti">Shteti:</label>
+                    <input type="text" id="shteti" name="shteti" minlength="3" maxlength="50" required>
+                </div>
+                <div>
+                    <label for="modeli">Emri ose Modeli i Uniformës:</label>
+                    <input type="text" id="modeli" name="modeli" minlength="2" maxlength="50" required>
+                </div>
+                <div>
+                    <label for="terreni">Lloji i Terrenit:</label>
+                    <select id="terreni" name="terreni" required>
+                        <option value="">Zgjidhni terrenin</option>
+                        <option value="pyll">Pyll / Malor</option>
+                        <option value="shkretetire">Shkretëtirë</option>
+                        <option value="multicam">Multicam</option>
+                        <option value="dimer">Dimër / Arktik</option>
+                        <option value="urban">Urban / Taktik</option>
+                    </select>
+                </div>
+                <div>
+                    <label for="pershkrimi">Përshkrim i shkurtër:</label>
+                    <textarea id="pershkrimi" name="pershkrimi" rows="4" minlength="10" required></textarea>
+                </div>
+                <button type="submit">Dërgo Sugjerimin</button>
+                <p id="mesazhi"></p>
+            </form>
+        </section>
+    </main>
+    
+    <div id="modal" style="display: none;">
+        <div>
+            <button type="button" id="mbyll">&times;</button>
+            <h3 id="titulli-modal"></h3>
+            <p id="teksti-modal"></p>
+        </div>
+    </div>
+
+    <footer>
+        <p><small>&copy; 2026 Global Military Project - FIEK, Universiteti i Prishtinës.</small></p>
+    </footer>
+<script src="uniforms.js" defer></script>
+</body>
+</html>

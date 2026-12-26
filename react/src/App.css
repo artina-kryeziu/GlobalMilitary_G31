@@ -1,0 +1,132 @@
+body {
+  background: linear-gradient(135deg, #121412, #1e241e);
+  color: #f0f0f0;
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+}
+
+.header-ushtarak {
+  background-color: #1a1d1a !important;
+  border-bottom: 3px solid #4b5320;
+}
+
+.header-ushtarak .navbar-nav {
+  gap: 1.5rem;
+}
+
+.header-ushtarak .nav-link {
+  color: #f0f0f0 !important;
+  font-weight: 700;
+  transition: color 0.3s ease;
+}
+
+.header-ushtarak .nav-link:hover,
+.header-ushtarak .nav-link.active {
+  color: #c2b280 !important;
+}
+
+.hyrja-ushtarake {
+  background-color: rgba(75, 83, 32, 0.2);
+  border-radius: 8px;
+  padding: 2.5rem 1rem;
+}
+
+.hyrja-ushtarake h1 {
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.karta-ushtarake {
+  background-color: #262b26 !important;
+  color: #f0f0f0 !important;
+  border: 1px solid #3a423a !important;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.karta-ushtarake:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5) !important;
+}
+
+.etiketa-ushtarake {
+  background-color: #4b5320 !important;
+  font-weight: 600;
+}
+
+.btn-filter {
+  background-color: #1a1d1a !important;
+  color: #f0f0f0 !important;
+  border: 1px solid #4b5320 !important;
+}
+
+.btn-filter:hover, .btn-filter.aktive {
+  background-color: #6b762e !important;
+}
+
+.btn-detajet {
+  background-color: transparent !important;
+  border: 1px solid #c2b280 !important;
+  color: #c2b280 !important;
+}
+
+.btn-detajet:hover {
+  background-color: #c2b280 !important;
+  color: #1a1d1a !important;
+  font-weight: 700;
+}
+
+.kutia-erret {
+  background-color: #262b26;
+  padding: 1.5rem;
+  border-radius: 8px;
+  border: 1px solid #3a423a;
+}
+
+.modal-ushtarak {
+  background-color: #262b26 !important;
+  color: #f0f0f0 !important;
+  border: 2px solid #c2b280 !important;
+}
+
+.form-control::placeholder {
+  color: #8c968c !important;
+  opacity: 1;
+}
+
+.btn-dergo {
+  background-color: #4b5320 !important;
+  border-color: #4b5320 !important;
+  color: #f0f0f0 !important;
+  transition: background-color 0.3s ease;
+}
+
+.btn-dergo:hover {
+  background-color: #6b762e !important;
+  border-color: #6b762e !important;
+}
+
+.tabela-ushtarake {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #262b26 !important;
+  color: #f0f0f0 !important;
+}
+
+.tabela-ushtarake th,
+.tabela-ushtarake td {
+  padding: 0.9rem !important;
+  text-align: left;
+  background-color: transparent !important;
+  color: #f0f0f0 !important;
+  border: none !important;
+  border-bottom: 1px solid #3a423a !important;
+}
+
+.tabela-ushtarake thead th {
+  background-color: #4b5320 !important;
+  font-weight: 700;
+}
+
+.tabela-ushtarake tbody tr:nth-child(even) {
+  background-color: rgba(255, 255, 255, 0.03) !important;
+}
