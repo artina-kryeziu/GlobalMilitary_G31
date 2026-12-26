@@ -1,0 +1,221 @@
+*
+{
+   box-sizing: border-box;
+   margin: 0;
+   padding: 0; 
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #121412, #1e241e);
+    color:#f0f0f0;
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main { flex: 1; }
+
+.koka-e-faqes {
+    background-color: #1a1d1a;
+    border-bottom: 3px solid #4b5320;
+    padding: 1rem 0;
+}
+
+.permbajtja-e-kokes {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.logoja {
+    color: #f0f0f0;
+    font-size: 28px;
+    font-weight: 700;
+    text-decoration: none;
+    letter-spacing: 2px;
+}
+
+.logoja span, .logoja-fundit span { color: #c2b280; }
+
+.lista-e-menyse {
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+}
+
+.lista-e-menyse a {
+    color: #f0f0f0;
+    text-decoration: none;
+    font-weight: 700;
+    padding: 0.5rem;
+    transition: color 0.3s ease;
+}
+
+.lista-e-menyse a:hover, .lista-e-menyse a.aktive { color: #c2b280; }
+
+.pjesa-trajnime {
+    width: 90%;
+    max-width: 1200px;
+    margin: 2rem auto 0 auto;
+    text-align: center;
+    padding: 3rem 1.5rem;
+    background-color: rgba(75, 83, 32, 0.2);
+    border: 1px solid #4b5320;
+    border-radius: 8px;
+    animation: shfaqje 0.8s ease;
+}
+
+.teksti-hyres {
+    color: #c2b280;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 0.5rem;
+}
+
+.pjesa-trajnime h1 { font-size: 38px; margin-bottom: 0.5rem; }
+.pjesa-trajnime h1 span, .titulli-seksionit h2 span { color: #c2b280; }
+
+.vija-kryesore, .vija-ndarjes {
+    width: 70px;
+    height: 4px;
+    background-color: #4b5320;
+    margin: 1rem auto;
+}
+
+@keyframes shfaqje {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.seksioni { padding: 3rem 0; }
+.seksioni.i-erret { background-color: transparent; }
+
+.brenda-seksionit {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.titulli-seksionit { text-align: center; margin-bottom: 2rem; }
+.titulli-seksionit h2 { font-size: 28px; }
+
+.filtri-fazave {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 2.5rem;
+}
+
+.buton-filtri {
+    padding: 0.6rem 1.2rem;
+    background-color: #1a1d1a;
+    color: #f0f0f0;
+    border: 1px solid #4b5320;
+    border-radius: 4px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.buton-filtri:hover, .buton-filtri.aktiv { background-color: #6b762e; }
+
+.faza { margin-bottom: 3rem; }
+.faza:last-child { margin-bottom: 0; }
+.faza.fshehur { display: none; }
+
+.koka-e-fazes {
+    display: flex;
+    align-items: baseline;
+    gap: 1rem;
+    padding-bottom: 0.8rem;
+    margin-bottom: 1.5rem;
+    border-bottom: 1px solid #3a423a;
+}
+
+.numri-fazes { color: #c2b280; font-size: 26px; font-weight: 700; }
+.koka-e-fazes h3 { font-size: 22px; }
+.koka-e-fazes p { margin-left: auto; color: #b0b5b0; font-size: 14px; }
+
+.rrjeta-trajnimeve {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.5rem;
+}
+
+.karta-trajnimit {
+    background-color: #262b26;
+    border: 1px solid #3a423a;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    padding: 1.5rem;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.karta-trajnimit:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+}
+
+.karta-trajnimit h4 { color: #c2b280; font-size: 18px; margin-bottom: 0.5rem; }
+
+.mbeshtjellesi-tabeles { width: 100%; overflow-x: auto; margin-top: 1rem; }
+
+.tabela-rregullave {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #262b26;
+}
+
+.tabela-rregullave th, .tabela-rregullave td {
+    padding: 0.9rem;
+    text-align: left;
+    border-bottom: 1px solid #3a423a;
+}
+
+.tabela-rregullave th { background-color: #4b5320; }
+.tabela-rregullave td:first-child { color: #c2b280; font-weight: 700; }
+.tabela-rregullave tbody tr:nth-child(even) { background-color: rgba(255, 255, 255, 0.03); }
+.tabela-rregullave td.pasoja-e-rende { color: #E88C78; font-weight: 700; }
+
+.shenim-tabeles { margin-top: 1.5rem; text-align: center; color: #b0b5b0; font-size: 14px; }
+.shenim-tabeles a { color: #c2b280; }
+.shenim-tabeles a:hover { color: #f0f0f0; }
+
+a:focus-visible, button:focus-visible {
+    outline: 2px solid #c2b280;
+    outline-offset: 2px;
+}
+
+.fundi-i-faqes {
+    text-align: center;
+    padding: 1.5rem;
+    background-color: #1a1d1a;
+    color: #b0b5b0;
+}
+
+.logoja-fundit { color: #f0f0f0; text-decoration: none; font-weight: 700; font-size: 20px; }
+
+@media (max-width: 800px) {
+    .rrjeta-trajnimeve { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .koka-e-fazes {flex-wrap: wrap;}
+    .koka-e-fazes p { margin-left: 0; width: 100%; }
+}
+
+@media (max-width: 520px) {
+    .rrjeta-trajnimeve { grid-template-columns: 1fr; }
+    .pjesa-trajnime h1 { font-size: 26px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .pjesa-trajnime { animation: none; }
+    .karta-trajnimit, .buton-filtri, .lista-e-menyse a { transition: none; }
+}
