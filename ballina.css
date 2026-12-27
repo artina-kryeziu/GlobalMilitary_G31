@@ -1,0 +1,327 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #121412, #1e241e);
+    color: #f0f0f0;
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+/* Koka dhe menyja (identike me uniforms.css) */
+.koka-e-faqes {
+    width: 100%;
+    background-color: #1a1d1a;
+    border-bottom: 3px solid #4b5320;
+    padding: 1rem 0;
+    position: relative;
+    z-index: 10;
+}
+
+.permbajtja-e-kokes {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.logoja {
+    color: #f0f0f0;
+    text-decoration: none;
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.logoja span,
+.logoja-fundit span {
+    color: #c2b280;
+}
+
+.lista-e-menyse {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    list-style: none;
+}
+
+.lista-e-menyse a {
+    color: #f0f0f0;
+    text-decoration: none;
+    font-weight: 700;
+    padding: 0.5rem;
+    transition: color 0.3s ease;
+}
+
+.lista-e-menyse a:hover,
+.lista-e-menyse a.aktive {
+    color: #c2b280;
+}
+
+/* Pjesa kryesore me video */
+.pjesa-kryesore {
+    min-height: 600px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    border-bottom: 2px solid #4b5320;
+}
+
+.videoja-kryesore {
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.mbulesa-erresuese {
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background-color: rgba(18, 20, 18, 0.72);
+}
+.permbajtja-kryesore {
+    position: relative;
+    z-index: 2;
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 4rem 0;
+    animation: shfaqje 0.8s ease;
+}
+
+@keyframes shfaqje {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.teksti-hyres,
+.teksti-siper-titullit,
+.teksti-permbylles p {
+    color: #c2b280;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 0.8rem;
+}
+
+.permbajtja-kryesore h1 {
+    font-size: 56px;
+    line-height: 1.15;
+    letter-spacing: 2px;
+}
+
+.permbajtja-kryesore h1 span,
+.titulli-rreth-nesh h2 span {
+    color: #c2b280;
+}
+
+.vija-kryesore,
+.vija-ndares {
+    width: 70px;
+    height: 4px;
+    background-color: #4b5320;
+    margin: 1.2rem 0;
+}
+
+.vija-ndares {
+    margin: 1.2rem auto;
+}
+
+.pershkrimi-kryesor {
+    max-width: 550px;
+    color: #e0e0e0;
+    font-size: 17px;
+}
+
+/* Seksioni Rreth nesh */
+.rreth-global-military {
+    padding: 5rem 0;
+    position: relative;
+    display: flex;
+    align-items: center;
+    background: url("imazhe-home/rreth-nesh.jpg") center / cover no-repeat;
+    border-bottom: 2px solid #4b5320;
+}
+
+.mbulesa-rreth-nesh,
+.mbulesa-permbyllese {
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background-color: rgba(18, 20, 18, 0.85);
+}
+
+.permbajtja-rreth-nesh {
+    position: relative;
+    z-index: 2;
+    width: 90%;
+    max-width: 1000px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.titulli-rreth-nesh {
+    cursor: pointer;
+}
+
+.titulli-rreth-nesh h2,
+.teksti-permbylles h2 {
+    font-size: 32px;
+    letter-spacing: 1.5px;
+}
+
+.titulli-rreth-nesh:hover h2 span {
+    color: #ffffff;
+    transition: color 0.3s ease;
+}
+
+/* Teksti qe shfaqet pas klikimit */
+.teksti-rreth-nesh {
+    max-width: 800px;
+    margin: 0 auto;
+    max-height: 0;
+    opacity: 0;
+    overflow: hidden;
+    visibility: hidden;
+    transition: max-height 0.6s ease, opacity 0.5s ease, margin 0.5s ease;
+}
+
+.teksti-rreth-nesh.shfaqet {
+    max-height: 500px;
+    opacity: 1;
+    visibility: visible;
+    margin-top: 1.5rem;
+}
+
+.teksti-rreth-nesh p {
+    color: #e0e0e0;
+    margin-bottom: 1rem;
+}
+/* Pjesa permbyllese */
+.pjesa-permbyllese {
+    padding: 4rem 0;
+    position: relative;
+    background: url("imazhe-home/kontakt.jpg") center / cover no-repeat;
+}
+
+.permbajtja-permbyllese {
+    position: relative;
+    z-index: 2;
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+}
+
+.butoni-aplikimit {
+    display: inline-block;
+    padding: 0.8rem 1.8rem;
+    background-color: #4b5320;
+    color: #f0f0f0;
+    text-decoration: none;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    border: 1px solid #c2b280;
+    border-radius: 4px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.butoni-aplikimit:hover {
+    background-color: #c2b280;
+    color: #1a1d1a;
+}
+
+/* Fokusi me tastierë */
+a:focus-visible {
+    outline: 2px solid #c2b280;
+    outline-offset: 2px;
+    border-radius: 4px;
+}
+
+/* Fundi i faqes (identik me uniforms.css) */
+.fundi-i-faqes {
+    background-color: #1a1d1a;
+    color: #b0b5b0;
+    text-align: center;
+    padding: 1rem 0;
+    width: 100%;
+    margin-top: auto;
+}
+.logoja-fundit {
+    color: #f0f0f0;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.motoja-faqes {
+    margin-top: 0.5rem;
+    font-size: 14px;
+}
+
+.te-drejtat {
+    font-size: 13px;
+    margin-top: 0.8rem;
+}
+
+/* Pershtatja per tablet & mobile */
+@media (max-width: 800px) {
+    .permbajtja-e-kokes,
+    .permbajtja-permbyllese {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .lista-e-menyse {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 1rem;
+    }
+
+    .vija-kryesore {
+        margin: 1.2rem auto;
+    }
+
+    .pershkrimi-kryesor {
+        margin: 0 auto;
+    }
+}
+
+@media (max-width: 520px) {
+    .permbajtja-kryesore h1 {
+        font-size: 36px;
+    }
+
+    .titulli-rreth-nesh h2,
+    .teksti-permbylles h2 {
+        font-size: 24px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .permbajtja-kryesore { animation: none; }
+    .lista-e-menyse a, .butoni-aplikimit, .teksti-rreth-nesh { transition: none; }
+}

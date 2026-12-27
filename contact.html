@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Kontaktoni ekipin e Global Military ose aplikoni për më shumë informacione rreth trajnimeve dhe pajisjeve ushtarake.">
+    <title>Kontakt dhe Aplikim - Global Military</title>
+    <link rel="stylesheet" href="kontakt.css">
+</head>
+<body>
+
+    <!-- Navigimi -->
+    <header class="koka-e-faqes">
+        <div class="permbajtja-e-kokes">
+            <a href="index.html" class="logoja">GLOBAL <span>MILITARY</span></a>
+             <nav>
+                <ul class="lista-e-menyse">
+                    <li><a href="index.html" >Ballina</a></li>
+                    <li><a href="uniforms.html">Uniformat</a></li>
+                    <li><a href="equipment.html">Pajisjet</a></li>
+                    <li><a href="rules-training.html">Trajnimet & Rregullat</a></li>
+                    <li><a href="contact.html" class="aktive">Kontakti</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Kontakti dhe formulari -->
+        <section class="kontakti-kryesor">
+            <div class="permbajtja-kontaktit">
+                <div class="teksti-kontaktit">
+                    <p class="mbishkrimi-kontaktit">GLOBAL MILITARY</p>
+                    <h1>BËHU PJESË E GLOBAL MILITARY</h1>
+                    <div class="vija-kontaktit"></div>
+                    <h2>Keni interesim për botën ushtarake? Na kontaktoni për më shumë informacione.</h2>
+                    <p>Për çdo pyetje apo interesim, jemi këtu për t'ju ndihmuar.</p>
+                </div>
+
+                <div class="pjesa-aplikimit">
+                    <h2>APLIKO TANI</h2>
+                    <p>Plotësoni të dhënat tuaja.</p>
+                    <form id="formulari-aplikimit">
+                        <div>
+                            <label for="emri">Emri dhe mbiemri:</label>
+                            <input type="text" id="emri" name="emri" minlength="3" placeholder="Shkruani emrin dhe mbiemrin" required>
+                        </div>
+
+                        <div>
+                            <label for="email">Email adresa:</label>
+                            <input type="email" id="email" name="email" placeholder="shembull@email.com" required>
+                        </div>
+
+                        <div>
+                            <label for="telefoni">Numri i telefonit:</label>
+                            <input type="tel" id="telefoni" name="telefoni" placeholder="+383 44 000 000" required>
+                        </div>
+
+                        <div>
+                            <label for="qyteti">Qyteti:</label>
+                            <input type="text" id="qyteti" name="qyteti" placeholder="p.sh. Prishtinë" required>
+                        </div>
+
+                        <div>
+                            <label for="interesimi">Lloji i interesimit:</label>
+                            <select id="interesimi" name="interesimi" required>
+                                <option value="">Zgjidhni interesimin</option>
+                                <option value="Informacione">Informacione</option>
+                                <option value="Aplikim">Aplikim</option>
+                                <option value="Pyetje">Pyetje tjetër</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label for="mesazhi">Mesazhi juaj:</label>
+                            <textarea id="mesazhi" name="mesazhi" minlength="10" placeholder="Shkruani mesazhin tuaj..." rows="4" required></textarea>
+                        </div>
+
+                        <button type="submit">DËRGO MESAZHIN</button>
+                        <p id="mesazhi-konfirmimit"></p>
+                    </form>
+                </div>
+            </div>
+        </section>
+         <!-- Mënyrat e kontaktit -->
+        <section class="seksioni-menyra-kontaktit">
+            <div class="titulli-menyra-kontaktit">
+                <p>NA GJENI KËTU</p>
+                <h2>MËNYRAT E KONTAKTIT</h2>
+            </div>
+            <div class="karta-kontaktit">
+                <article class="karta-menyres-kontaktit">
+                    <h3>EMAIL</h3>
+                    <p>info@globalmilitary.com</p>
+                </article>
+                <article class="karta-menyres-kontaktit">
+                    <h3>TELEFONI</h3>
+                    <p>+383 44 000 000</p>
+                </article>
+                <article class="karta-menyres-kontaktit">
+                    <h3>LOKACIONI</h3>
+                    <p>Prishtinë, Kosovë</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <!-- Fundi i faqes -->
+   <footer class="fundi-i-faqes">
+    <p><small>&copy; 2026 Global Military Project - FIEK, Universiteti i Prishtinës.</small></p>
+</footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
